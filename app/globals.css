@@ -2,28 +2,28 @@
 :root {
   --background: #ffffff;
   --foreground: #333333;
-  --primary: #1b2a4e;
+  --primary: #ea555a;
   --primary-foreground: #ffffff;
-  --secondary: #2f6db5;
+  --secondary: #5b7fe8;
   --secondary-foreground: #ffffff;
-  --accent: #d7263d;
-  --accent-foreground: #ffffff;
-  --muted: #f4f5f7;
+  --muted: #f1f1f1;
   --muted-foreground: #6b7280;
   --border: #e5e7eb;
 }
 @theme inline {
+  --font-sans: var(--font-montserrat);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
-  --color-accent: var(--accent);
-  --color-accent-foreground: var(--accent-foreground);
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
+}
+@utility highlight {
+  @apply box-decoration-clone bg-secondary px-3 text-secondary-foreground sm:px-4;
 }
 @layer base {
   body {
